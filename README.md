@@ -11,6 +11,7 @@
 ###
 
 <h1 data-importer="text" align="left">Olá! Me chamo José Luiz.</h1>
+<p>Cursando técnico em Informática na EEEP Dona Creusa do Carmo rocha.</p>
 
 ###
 
